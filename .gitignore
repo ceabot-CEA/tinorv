@@ -1,0 +1,13 @@
+# Build output
+build/
+*.bin
+*.asc
+*.json
+*.vcd
+*.vvp
+*.log
+# Apio
+.apio/
+# OS
+.DS_Store*.vvp
+*.log

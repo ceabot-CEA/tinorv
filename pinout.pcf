@@ -1,0 +1,36 @@
+# -----------------------------------------------------------------------------
+#- EDU-CIAA-FPGA — TinoRV RISC-V SoC Pin Constraints
+#- iCE40-HX4K in TQ144 package (configured as HX8K with 4K banner)
+#- Clock: 12 MHz on pin 94
+#- Reset: Active-low on pin 37 (shared with J5 pin 1)
+# -----------------------------------------------------------------------------
+
+# Clock and Reset
+set_io -nowarn clk      94
+set_io -nowarn reset_n  37
+
+# Onboard LEDs (active low)
+set_io -nowarn LED0     1
+set_io -nowarn LED1     2
+set_io -nowarn LED2     3
+set_io -nowarn LED3     4
+
+# PMOD-DTx2 on J6 (7-segment display)
+set_io -nowarn seg_a    18
+set_io -nowarn seg_b    22
+set_io -nowarn seg_c    21
+set_io -nowarn seg_d    19
+set_io -nowarn seg_e    23
+set_io -nowarn seg_f    24
+set_io -nowarn seg_g    20
+set_io -nowarn sel      17
+
+# PMOD-LEDx8 on J5
+set_io -nowarn led0     16
+set_io -nowarn led1     15
+set_io -nowarn led2     12
+set_io -nowarn led3     11
+set_io -nowarn led4     10
+set_io -nowarn led5     9
+set_io -nowarn led6     8
+set_io -nowarn led7     7
