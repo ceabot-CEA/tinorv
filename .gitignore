@@ -6,8 +6,21 @@ build/
 *.vcd
 *.vvp
 *.log
+
 # Apio
 .apio/
+
 # OS
-.DS_Store*.vvp
-*.log
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Backup files
+*.bak
+*.orig
